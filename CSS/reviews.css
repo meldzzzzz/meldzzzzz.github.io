@@ -1,0 +1,531 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FBF4E4;
+    font-family: 'Montserrat', sans-serif;
+    color: #5C4942;
+}
+
+/* de aqui a la siguiente marquita con un uwu es lo de arriba*/
+.pagina-contenedor {
+    width: 100%;
+    padding-bottom: 30px;
+}
+
+.barra-superior {
+    background-color: #FFFDF8;
+    position: relative;
+    overflow: hidden;
+}
+
+.fila-navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 40px;
+    gap: 16px;
+    position: relative;
+}
+
+.enlace-home {
+    background-color: #EF719F;
+    color: #FFFDF8;
+    text-decoration: none;
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1;
+    padding: 8px 20px;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.enlace-nav {
+    font-family: 'Aboreto', cursive;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+    z-index: 2;
+}
+
+.espacio-galleta {
+    width: 185px;
+    height: 58px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.imagen-galleta {
+    width: 185px;
+    height: auto;
+    position: absolute;
+    top: -85px;
+    z-index: 10;
+    pointer-events: none;
+}
+.franja-cake {
+    background-color: #EF719F;
+    color: #FFFDF8;
+    font-family: 'Aboreto', cursive;
+    font-size: 15px;
+    letter-spacing: 0.18em;
+    padding: 5px 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+.contenido-principal {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 36px 40px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.encabezado-reviews {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.destello-titulo {
+    color: #EF719F;
+    font-size: 20px;
+}
+
+.titulo-reviews {
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 62.56px;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    color: #C74876;
+    text-align: center;
+}
+
+.subtitulo-reviews {
+    margin-top: 6px;
+    font-size: 15px;
+    font-weight: 500;
+    color: #6B5650;
+    text-align: center;
+}
+
+.separador-corazon {
+    margin-top: 10px;
+    margin-bottom: 28px;
+    width: 170px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.linea-decorativa {
+    flex: 1;
+    height: 1px;
+    background-color: #E8B5C6;
+}
+
+.icono-corazon {
+    color: #EF719F;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.grid-resenas {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 235px repeat(3, 1fr);
+    gap: 20px;
+    align-items: stretch;
+}
+
+.tarjeta-resumen {
+    background-color: #F7D9DC;
+    border-radius: 24px;
+    padding: 28px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    box-shadow: 0 6px 16px rgba(199, 72, 118, 0.08);
+}
+
+.puntaje-grande {
+    font-size: 54px;
+    font-weight: 700;
+    line-height: 1;
+    color: #C74876;
+    margin-bottom: 12px;
+}
+
+.estrellas-resumen {
+    color: #E86A98;
+    font-size: 20px;
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+.estrella-vacia {
+    color: #E5A9BE;
+}
+
+.estrella-media {
+    opacity: 0.65;
+}
+
+.total-resenas {
+    font-size: 13.5px;
+    font-weight: 500;
+    color: #5C4942;
+    margin-bottom: 14px;
+}
+
+.divisor-resumen {
+    width: 120px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+}
+
+.linea-pequena {
+    flex: 1;
+    height: 1px;
+    background-color: #E5A9BE;
+}
+
+.corazon-pequeno {
+    color: #E86A98;
+    font-size: 11px;
+}
+
+.clientes-felices {
+    font-size: 12px;
+    font-weight: 500;
+    color: #6B5650;
+}
+
+.tarjeta-comentario {
+    background-color: #FFFDF9;
+    border-radius: 24px;
+    padding: 22px 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: 0 6px 18px rgba(92, 73, 66, 0.06);
+}
+
+.cabecera-tarjeta {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.estrellas-tarjeta {
+    color: #E86A98;
+    font-size: 16px;
+    letter-spacing: 2px;
+    padding-top: 4px;
+}
+
+.comillas-decorativas {
+    font-family: Georgia, serif;
+    font-size: 46px;
+    line-height: 0.65;
+    color: #F4C4D3;
+    user-select: none;
+}
+
+.texto-comentario {
+    font-size: 14px;
+    line-height: 1.55;
+    color: #4A3B36;
+    margin-bottom: 24px;
+}
+
+.pie-cliente {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar-cliente {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: #F7D9DC;
+    flex-shrink: 0;
+    font-size: 9px;
+    color: #8a5a68;
+}
+
+.datos-cliente {
+    display: flex;
+    flex-direction: column;
+}
+
+.nombre-cliente {
+    font-size: 13px;
+    font-weight: 700;
+    color: #3D302C;
+}
+
+.estado-cliente {
+    font-size: 11px;
+    color: #8C7770;
+    margin-top: 2px;
+}
+
+.check-verificado {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: #E86A98;
+    color: #FFFFFF;
+    font-size: 8px;
+    margin-left: 2px;
+}
+
+.caja-formulario-resena {
+    margin-top: 32px;
+    width: 100%;
+    background-color: #F7D9DC;
+    border-radius: 26px;
+    padding: 28px 36px;
+    display: grid;
+    grid-template-columns: 260px 1px 1fr;
+    gap: 28px;
+    align-items: center;
+    box-shadow: 0 6px 16px rgba(199, 72, 118, 0.08);
+}
+
+.invitacion-resena {
+    text-align: center;
+}
+
+.titulo-deja-resena {
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 46px;
+    line-height: 1;
+    color: #C74876;
+    margin-bottom: 8px;
+}
+
+.texto-invitacion {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #6B5650;
+}
+
+.divisor-vertical {
+    width: 1px;
+    height: 120px;
+    background-color: #E6A8BD;
+}
+
+.formulario-resena {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.selector-estrellas {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.btn-estrella {
+    background: transparent;
+    border: none;
+    color: #E86A98;
+    font-size: 24px;
+    line-height: 1;
+    cursor: pointer;
+    padding: 0;
+}
+
+.campo-comentario {
+    width: 100%;
+    min-height: 78px;
+    background-color: #FFFDF9;
+    border: 1px solid #F2CED9;
+    border-radius: 14px;
+    padding: 12px 16px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13.5px;
+    color: #4A3B36;
+    resize: vertical;
+    outline: none;
+}
+
+.campo-comentario::placeholder {
+    color: #A8948E;
+}
+
+.acciones-formulario {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.btn-enviar-resena {
+    background-color: #D95B88;
+    color: #FFFFFF;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(199, 72, 118, 0.25);
+}
+
+@media (max-width: 1050px) {
+    .grid-resenas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .caja-formulario-resena {
+        grid-template-columns: 1fr;
+    }
+
+    .divisor-vertical {
+        width: 100%;
+        height: 1px;
+    }
+}
+
+@media (max-width: 850px) {
+    .fila-navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 14px 16px;
+    }
+
+    .espacio-galleta {
+        width: 100%;
+        height: auto;
+        order: -1;
+        margin-bottom: 6px;
+    }
+
+    .imagen-galleta {
+        position: static;
+        width: 120px;
+    }
+
+    .grid-resenas {
+        grid-template-columns: 1fr;
+    }
+}
+/* desde aqui en delante puse lo de el final del mapita y lo de los derechos reservados*/
+.seccion-inferior {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 390px;
+    margin: 0 auto;
+    background-image: url("../imagenes/bajo1.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.informacion-redes {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 40%;
+    padding: 25px;
+    background-color: #F7D9DC;
+    border-radius: 20px;
+    text-align: left;
+    color: #C74876;
+    z-index: 2;
+}
+
+.informacion-redes h2 {
+    font-family: 'Birthstone Bounce', cursive;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.informacion-redes a {
+    color: #C74876;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.direccion {
+    color: #754052;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.mapa {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 45%;
+    height: 320px;
+    border: 5px solid #FFFDF8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 2;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+.final-derechos {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 65px;
+    margin: 0 auto;
+    background-color: #D8446F;
+    color: #FFFDF8;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+/*aqui acaba lol*/

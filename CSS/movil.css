@@ -1,0 +1,381 @@
+/* =========================================================
+   movil.css — adaptación para celular y tableta
+   Se carga DESPUÉS del CSS de cada página. Todo está dentro
+   de media queries, así que la versión de computadora no cambia.
+   ========================================================= */
+
+/* Evita que cualquier elemento ensanche la página hacia los lados */
+html {
+    -webkit-text-size-adjust: 100%;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+}
+
+/* ---------- Tableta y celular grande (hasta 850px) ---------- */
+@media (max-width: 850px) {
+
+    /* Menú: galleta arriba y los enlaces en una fila que se acomoda */
+    .barra-superior {
+        overflow: visible;
+    }
+
+    .fila-navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        align-items: center;
+        gap: 10px 14px;
+        padding: 12px 12px 14px;
+    }
+
+    .espacio-galleta {
+        width: 100%;
+        height: auto;
+        order: -1;
+        margin-bottom: 0;
+    }
+
+    .imagen-galleta {
+        position: static;
+        width: 110px;
+        top: auto;
+    }
+
+    .enlace-home {
+        font-size: 28px;
+        padding: 6px 16px;
+    }
+
+    .enlace-nav {
+        font-size: 13px;
+        padding: 10px 4px;      /* área de toque más cómoda */
+    }
+
+    .franja-cake,
+    .franja-cake1 {
+        font-size: 13px;
+    }
+
+    /* Sección del mapa: de posición absoluta a columna */
+    .seccion-inferior {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 22px;
+        padding: 28px 16px;
+    }
+
+    .informacion-redes,
+    .mapa {
+        position: static;
+        transform: none;
+        width: 100%;
+    }
+
+    .informacion-redes {
+        padding: 20px;
+    }
+
+    .informacion-redes h2 {
+        font-size: 32px;
+        line-height: 1.1;
+    }
+
+    .direccion {
+        font-size: 15px;
+    }
+
+    .mapa {
+        height: 280px;
+    }
+
+    .final-derechos {
+        font-size: 12px;
+        line-height: 1.6;
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ---------- Celular (hasta 600px) ---------- */
+@media (max-width: 600px) {
+
+    /* Páginas con .contenido-principal: menos margen lateral */
+    .contenido-principal {
+        padding: 24px 16px 0;
+    }
+
+    /* La sección de redes, la franja y el footer van de orilla a orilla
+       aunque estén dentro de .contenido-principal (pasa en Sabores) */
+    .contenido-principal > .seccion-inferior,
+    .contenido-principal > .final-derechos,
+    .contenido-principal > .franja-cake2 {
+        width: calc(100% + 32px);
+        max-width: none;
+        margin-left: -16px;
+        margin-right: -16px;
+    }
+
+    .titulo-seccion {
+        font-size: 44px;
+        line-height: 1.1;
+    }
+
+    /* ----- Inicio ----- */
+    .banner-inicio {
+        height: auto;
+    }
+
+    .contenido-banner {
+        flex-direction: column;
+        justify-content: flex-start;
+        text-align: center;
+        padding: 28px 20px 8px;
+        gap: 8px;
+    }
+
+    .texto-banner {
+        width: 100%;
+    }
+
+    .texto-banner h1 {
+        font-size: 50px;
+        line-height: 1;
+        margin-bottom: 8px;
+    }
+
+    .texto-banner h1 br {
+        display: none;
+    }
+
+    .boton-pedido {
+        font-size: 17px;
+        padding: 14px 20px;
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .imagen-banner {
+        width: 100%;
+        height: auto;
+        flex: 0 0 auto;
+    }
+
+    .imagen-banner img {
+        height: 300px;
+    }
+
+    .franja-cake2 {
+        font-size: 13px;
+    }
+
+    .seccion-trabajo {
+        padding: 8px 14px 22px;
+    }
+
+    .titulo-trabajo,
+    .titulo-trabajo2 {
+        font-size: 40px;
+    }
+
+    .galeria-trabajos {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .galeria-trabajos .tarjeta-trabajo:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 6px);
+        justify-self: center;
+    }
+
+    .tarjeta-trabajo {
+        height: auto;
+    }
+
+    .boton-trabajo {
+        font-size: 13px;
+        min-height: 46px;
+    }
+
+    .foto-trabajo {
+        height: 190px;
+    }
+
+    /* Comentarios del inicio: letra legible */
+    .seccion-comentarios {
+        padding: 18px 10px;
+    }
+
+    .usuario-comentario {
+        font-size: 13px;
+    }
+
+    .usuario-comentario small {
+        font-size: 11px;
+    }
+
+    .tarjeta-comentario p {
+        font-size: 13px;
+    }
+
+    .pie-comentario {
+        font-size: 11px;
+    }
+
+    .flecha-comentario {
+        width: 34px;
+        height: 34px;
+    }
+
+    .boton-trabajo2 {
+        min-height: 46px;
+        font-size: 14px;
+    }
+
+    /* ----- Sabores ----- */
+    .caja-sabores,
+    .caja-especiales {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 26px 14px 24px;
+        gap: 26px 12px;
+        border-radius: 24px;
+    }
+
+    .caja-especiales .tarjeta-pastel:last-child {
+        grid-column: 1 / -1;
+        width: calc(50% - 6px);
+        justify-self: center;
+    }
+
+    .contenedor-img {
+        height: 120px;
+    }
+
+    .etiqueta-sabor {
+        height: auto;
+        min-height: 36px;
+        padding: 7px 10px;
+        font-size: 11px;
+        line-height: 1.2;
+    }
+
+    .etiqueta-doble {
+        font-size: 10px;
+    }
+
+    /* ----- Páginas de galería (XV, bodas, etc.), postres, reviews,
+             nosotros y contacto: tipografías y espacios ----- */
+    .titulo-reviews,
+    .titulo-contacto {
+        font-size: 44px;
+        line-height: 1.1;
+    }
+
+    .encabezado-seccion,
+    .encabezado-reviews,
+    .encabezado-contacto {
+        gap: 10px;
+    }
+
+    .subtitulo-seccion,
+    .subtitulo-reviews,
+    .subtitulo-contacto {
+        font-size: 12px;
+        text-align: center;
+        line-height: 1.4;
+    }
+
+    .banner-descripcion {
+        gap: 8px;
+    }
+
+    .texto-descripcion {
+        padding: 12px 18px;
+        font-size: 13px;
+    }
+
+    .ramita-izq,
+    .ramita-der {
+        font-size: 16px;
+    }
+
+    .grid-cumpleanos {
+        gap: 18px;
+    }
+
+    .etiqueta-modelo {
+        font-size: 12px;
+    }
+
+    .banner-cotizacion {
+        padding: 22px 18px;
+        gap: 14px;
+    }
+
+    .titulo-cotizacion {
+        font-size: 36px;
+    }
+
+    .btn-cotizacion {
+        width: 100%;
+        text-align: center;
+        padding: 14px 18px;
+    }
+
+    /* Formularios: campos cómodos para el dedo.
+       16px evita que iPhone haga zoom al tocar un campo. */
+    input,
+    select,
+    textarea {
+        font-size: 16px;
+        max-width: 100%;
+    }
+
+    .campo-texto,
+    .input-box,
+    .select-box {
+        min-height: 46px;
+    }
+
+    .fila-campos {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .btn-enviar,
+    .btn-pedir-box,
+    .btn-enviar-resena {
+        min-height: 48px;
+        width: 100%;
+    }
+
+    .btn-estrella {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    /* Contacto: que los datos largos no se salgan */
+    .dato-medio {
+        overflow-wrap: anywhere;
+    }
+}
+
+/* ---------- Celulares muy angostos (hasta 360px) ---------- */
+@media (max-width: 360px) {
+    .titulo-seccion,
+    .titulo-reviews,
+    .titulo-contacto {
+        font-size: 38px;
+    }
+
+    .texto-banner h1 {
+        font-size: 44px;
+    }
+
+    .enlace-nav {
+        font-size: 12px;
+    }
+}

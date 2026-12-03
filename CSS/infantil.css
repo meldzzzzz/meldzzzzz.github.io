@@ -1,0 +1,412 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FBF4E4;
+    font-family: 'Montserrat', sans-serif;
+    color: #5C4942;
+}
+
+.pagina-contenedor {
+    width: 100%;
+    min-height: 100vh;
+    padding-bottom: 0;
+}
+
+.barra-superior {
+    background-color: #FFFDF8;
+    position: relative;
+    overflow: hidden;
+}
+
+.fila-navegacion {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 14px 40px;
+    gap: 16px;
+    position: relative;
+}
+
+.enlace-home {
+    background-color: #EF719F;
+    color: #FFFDF8;
+    text-decoration: none;
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 32px;
+    line-height: 1;
+    padding: 8px 20px;
+    border-radius: 4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+}
+
+.enlace-nav {
+    font-family: 'Aboreto', cursive;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.15;
+    letter-spacing: 0.06em;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+    z-index: 2;
+}
+
+.espacio-galleta {
+    width: 185px;
+    height: 58px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.imagen-galleta {
+    width: 185px;
+    height: auto;
+    position: absolute;
+    top: -85px;
+    z-index: 10;
+    pointer-events: none;
+}
+
+.franja-cake {
+    background-color: #EF719F;
+    color: #FFFDF8;
+    font-family: 'Aboreto', cursive;
+    font-size: 15px;
+    letter-spacing: 0.18em;
+    padding: 5px 12px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-align: center;
+    position: relative;
+    z-index: 5;
+}
+
+.contenido-principal {
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 34px 36px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.encabezado-seccion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+}
+
+.rayos-decorativos {
+    color: #EF719F;
+    font-size: 20px;
+}
+
+.titulo-seccion {
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 62.56px;
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    color: #C74876;
+    text-align: center;
+}
+
+.subtitulo-seccion {
+    margin-top: 6px;
+    font-family: 'Aboreto', cursive;
+    font-size: 14px;
+    letter-spacing: 0.08em;
+    color: #5C4942;
+    text-align: center;
+}
+
+.separador-corazon {
+    margin-top: 10px;
+    margin-bottom: 18px;
+    width: 190px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.linea-decorativa {
+    flex: 1;
+    height: 1px;
+    background-color: #E8B5C6;
+}
+
+.icono-corazon {
+    color: #EF719F;
+    font-size: 14px;
+    line-height: 1;
+}
+
+.banner-descripcion {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+.ramita-izq,
+.ramita-der {
+    color: #EF719F;
+    font-size: 22px;
+}
+
+.texto-descripcion {
+    background-color: #F7E3E7;
+    border-radius: 30px;
+    padding: 12px 36px;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: #6B5650;
+    text-align: center;
+}
+
+.grid-cumpleanos {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px 26px;
+}
+
+.tarjeta-cumpleanos {
+    position: relative;
+    background-color: #F7D9DC;
+    border-radius: 22px;
+    overflow: hidden;
+    aspect-ratio: 1 / 1;
+    box-shadow: 0 8px 18px rgba(92, 73, 66, 0.08);
+}
+
+.foto-cumpleanos {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    font-size: 11px;
+    color: #8a5a68;
+}
+
+.etiqueta-modelo {
+    position: absolute;
+    left: 14px;
+    right: 14px;
+    bottom: 14px;
+    height: 36px;
+    border-radius: 20px;
+    background-color: rgba(199, 72, 118, 0.92);
+    color: #FFFFFF;
+    font-size: 12px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 0 12px;
+    box-shadow: 0 4px 10px rgba(92, 73, 66, 0.16);
+}
+
+.banner-cotizacion {
+    margin-top: 38px;
+    width: 100%;
+    background-color: #F7D9DC;
+    border-radius: 50px;
+    padding: 18px 38px;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    box-shadow: 0 6px 16px rgba(199, 72, 118, 0.08);
+}
+
+.icono-cotizacion-izq {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+}
+
+.imagen-rebanada {
+    width: 64px;
+    height: 54px;
+    object-fit: contain;
+    font-size: 10px;
+    color: #8a5a68;
+}
+
+.destello-cotizacion {
+    color: #D95B88;
+    font-size: 16px;
+}
+
+.texto-cotizacion {
+    text-align: center;
+    flex: 1;
+}
+
+.titulo-cotizacion {
+    font-family: 'Birthstone Bounce', cursive;
+    font-weight: 500;
+    font-size: 40px;
+    line-height: 1.05;
+    color: #C74876;
+    margin-bottom: 4px;
+}
+
+.subtitulo-cotizacion {
+    font-size: 13px;
+    font-weight: 500;
+    color: #6B5650;
+}
+
+.btn-cotizacion {
+    background-color: #D95B88;
+    color: #FFFFFF;
+    text-decoration: none;
+    border-radius: 24px;
+    padding: 12px 26px;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    flex-shrink: 0;
+    box-shadow: 0 4px 12px rgba(199, 72, 118, 0.25);
+}
+
+@media (max-width: 900px) {
+    .grid-cumpleanos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner-cotizacion {
+        flex-direction: column;
+        border-radius: 28px;
+        text-align: center;
+    }
+}
+
+@media (max-width: 850px) {
+    .fila-navegacion {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 14px 16px;
+    }
+
+    .espacio-galleta {
+        width: 100%;
+        height: auto;
+        order: -1;
+        margin-bottom: 6px;
+    }
+
+    .imagen-galleta {
+        position: static;
+        width: 120px;
+    }
+}
+
+@media (max-width: 580px) {
+    .grid-cumpleanos {
+        grid-template-columns: 1fr;
+    }
+}
+/* desde aqui en delante puse lo de el final del mapita y lo de los derechos reservados*/
+.seccion-inferior {
+    position: relative;
+    width: 100%;
+    max-width: 1200px;
+    height: 390px;
+    margin: 0 auto;
+    background-image: url("../imagenes/bajo1.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.informacion-redes {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 40%;
+    padding: 25px;
+    background-color: #F7D9DC;
+    border-radius: 20px;
+    text-align: left;
+    color: #C74876;
+    z-index: 2;
+}
+
+.informacion-redes h2 {
+    font-family: 'Birthstone Bounce', cursive;
+    font-size: 35px;
+    margin-bottom: 12px;
+}
+
+.informacion-redes a {
+    color: #C74876;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.direccion {
+    color: #754052;
+    font-size: 14px;
+    line-height: 1.7;
+    margin-top: 15px;
+}
+
+.mapa {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 45%;
+    height: 320px;
+    border: 5px solid #FFFDF8;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 2;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+.final-derechos {
+    width: 100%;
+    max-width: 1200px;
+    min-height: 65px;
+    margin: 0 auto;
+    background-color: #D8446F;
+    color: #FFFDF8;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+}
+/*aqui acaba lol*/
